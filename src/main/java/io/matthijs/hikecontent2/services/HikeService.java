@@ -1,5 +1,13 @@
 package io.matthijs.hikecontent2.services;
 
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.contentful.java.cda.CDAClient;
+
+import io.matthijs.hikecontent2.model.HikeContentModel;
+
 @Service
 public class HikeService {
 
